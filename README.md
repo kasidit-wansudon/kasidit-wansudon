@@ -36,6 +36,8 @@
 | 🛠️ **[Kasidit](https://github.com/kasidit-wansudon/kasidit)** | Open-source framework for working with Claude Code: 5 modes, 8 specialist agents, MIT ([site](https://kasi.kasion.dev)) | Released |
 | 🤖 **[KasionL1](https://l1.kasion.dev)** | Multilingual AI chat playground on DeepSeek, reads images with Gemini | Web, beta |
 | 🛵 **[Kasion Go](https://delivery.kasion.dev)** | Rides, food delivery and parcels in one app | Prototype with example data |
+| 🌌 **[Ride the Light](https://light.kasion.dev)** | A scroll-driven 3D film from the Sun to the oldest light, made from real measurements of space (three.js) | Live |
+| 🧾 **[Renglón](https://renglon.kasion.dev)** | Reads Mexican invoices (CFDI), checks the sums and shows where the money goes | Demonstration |
 | ☁️ **[CloudHive](https://cloudhive.kasion.dev)** | Multi-tenant SaaS: organizations, roles, billing plans, admin area ([code](https://github.com/kasidit-wansudon/cloudhive)) | Demo, no real payments |
 
 ---
@@ -70,7 +72,7 @@ Personal projects, not used by customers. Each README says what works and what d
 
 ### 🌳 OakStack
 
-A collection of 70 small repositories for learning and reuse. They started in April 2026 as outlines and are being worked out one by one, so they are at very different stages: the README of each one is what counts. Index: [oakstack](https://github.com/kasidit-wansudon/oakstack)
+69 small repositories for learning and reuse, and [oak](https://github.com/kasidit-wansudon/oak-cli), the command that finds and copies them. They work and have tests; the README of each one says how it was checked and what was never tried. [Browse them](https://oakstack-super-app.vercel.app) or read the [index](https://github.com/kasidit-wansudon/oakstack).
 
 <details>
 <summary><b>All 70 repositories by topic</b></summary>
